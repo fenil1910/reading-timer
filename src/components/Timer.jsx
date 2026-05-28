@@ -61,12 +61,16 @@ export default function Timer() {
   const endTime = new Date();
 
   const payload = {
-    date: new Date().toLocaleDateString(),
-    startTime: startTime?.toLocaleTimeString(),
-    endTime: endTime.toLocaleTimeString(),
-    duration: seconds,
-    book: bookName.trim(),
-  };
+  date: new Date().toLocaleDateString(),
+  startTime: startTime.toLocaleTimeString(),
+  endTime: endTime.toLocaleTimeString(),
+
+  duration: `${hours}:${minutes}:${secs}`,
+
+  totalSeconds: seconds,
+
+  book: bookName.trim(),
+};
 
   console.log(payload);
 
